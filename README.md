@@ -2,8 +2,8 @@
 
 Secure software development lifecycle proof of concept for Parallel Works, an
 operating layer for isolated multiplayer worlds. Its active primary world is
-All of Create 2.6; Homestead 2.0.1 is retained for rollback and SkyFactory 4
-is a paused secondary session. Versioned `mc` and `sb`
+All of Create 2.9; All of Create 2.6 and Homestead 2.0.1 are retained for
+rollback, and SkyFactory 4 is a paused secondary session. Versioned `mc` and `sb`
 release slots keep each pack, world, and rollback target isolated. The platform
 runs on a Hetzner CX43 VPS with 30 controls mapped to SOC 2 TSC, ISO 27001
 Annex A, and NIST CSF.

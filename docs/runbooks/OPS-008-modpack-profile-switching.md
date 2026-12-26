@@ -23,8 +23,9 @@ must never open the Fabric 1.20.1 Homestead world.
 /opt/minecraft/releases/homestead/1.3.6/  # retained; render cache omitted
 /opt/minecraft/releases/homestead/2.0.1/  # retained primary rollback
 /opt/minecraft/releases/skyfactory4/4.2.4/
-/opt/minecraft/releases/all-of-create/2.6/ # active primary release
-/opt/minecraft/slots/mc -> ../releases/all-of-create/2.6
+/opt/minecraft/releases/all-of-create/2.6/ # retained rollback release
+/opt/minecraft/releases/all-of-create/2.9/ # active primary release
+/opt/minecraft/slots/mc -> ../releases/all-of-create/2.9
 /opt/minecraft/slots/sb -> ../releases/skyfactory4/4.2.4
 /opt/minecraft/homestead -> slots/mc      # compatibility path
 /opt/minecraft/skyfactory4-4.2.4 -> slots/sb
@@ -50,7 +51,8 @@ directory; the switcher never copies or converts another release's world.
 | Homestead 1.3.6 | `/opt/minecraft/releases/homestead/1.3.6/world` | Retained, disabled |
 | Homestead 2.0.1 | `/opt/minecraft/releases/homestead/2.0.1/world` | Retained, primary rollback |
 | SkyFactory 4.2.4 | `/opt/minecraft/releases/skyfactory4/4.2.4/world` | Retained; `sb` paused |
-| All of Create 2.6 | `/opt/minecraft/releases/all-of-create/2.6/world` | Active on `mc` |
+| All of Create 2.6 | `/opt/minecraft/releases/all-of-create/2.6/world` | Retained for rollback |
+| All of Create 2.9 | `/opt/minecraft/releases/all-of-create/2.9/world` | Active on `mc`; fresh world |
 
 The final pre-2.0 Homestead reference archive is stored outside normal backup
 retention under `/opt/minecraft/archive/homestead-pre-2.0-*/`. The retained
@@ -91,9 +93,9 @@ configuration, mods, integrity baseline, and reference archive remain.
 7. Register any new service, API route, monitoring labels, site page, DNS, and
    firewall rule before advertising the release.
 
-## All of Create 2.6 primary release
+## All of Create 2.6 historical promotion
 
-All of Create 2.6 is the selected industrial alternate for the primary `mc`
+All of Create 2.6 was the selected industrial alternate for the primary `mc`
 slot. It runs Minecraft 1.21.1 on NeoForge 21.1.256 with Temurin Java 21. The
 pack includes Create 6.0.10, Create: New Age's quested nuclear progression,
 Power Grid, Electro Energetics, and the pack's supported performance mods.

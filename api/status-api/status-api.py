@@ -22,7 +22,7 @@ PROFILE_FILES = {
 }
 DEFAULT_PROFILE = {
     "MC_PROFILE": "all-of-create",
-    "MC_PACK_NAME": "All of Create 2.6",
+    "MC_PACK_NAME": "All of Create 2.9",
     "MC_MINECRAFT_VERSION": "1.21.1",
     "MC_ADDRESS": "mc.geigercapital.us",
     "RCON_PORT": "25575",

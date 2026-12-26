@@ -28,7 +28,8 @@ feature-preservation reference. Any future pack must be reassessed against the
 current slot layout, storage headroom, memory budget, and its own fresh world.
 
 OPS-008 defines versioned releases and guarded `mc` and `sb` slot switches.
-Homestead 2.0.1 currently occupies `mc` on TCP 25565; its 1.3.6 release and
-world remain disabled and available for rollback. SkyFactory 4.2.4 occupies
+All of Create 2.9 currently occupies `mc` on TCP 25565 with a fresh world;
+All of Create 2.6 and Homestead 2.0.1 remain available for rollback.
+SkyFactory 4.2.4 occupies
 `sb` on TCP 25566 with its own Forge 1.12.2 runtime, Java 8 binary, world, and
 logs. Neither service opens another release's world.

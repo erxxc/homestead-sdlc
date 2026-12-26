@@ -1,6 +1,13 @@
 # Changelog
 
 ## [Unreleased]
+### Release
+- Promoted All of Create 2.9 to the primary `mc` slot on December 26, 2026
+  with a fresh, isolated world. The pinned NeoForge 21.1.267 release passed
+  two staging boots, a read-back world archive, and a backup-first guarded
+  switch. Its first production backup verified; the 2.6 world remains intact
+  for rollback.
+
 ### Security
 - Added a pinned, fail-closed All of Create 2.6 installation lane: the official
   pack and NeoForge 21.1.256 installer are SHA-256 verified, upstream dynamic

@@ -1,0 +1,9 @@
+[Unit]
+Description=Promote All of Create 2.9 fresh world to mc
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /opt/parallel-works/aoc-v2.9-deploy/infrastructure/promote-all-of-create-v2.9.sh
+TimeoutStartSec=45min
