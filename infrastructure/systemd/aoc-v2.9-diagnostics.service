@@ -1,0 +1,8 @@
+[Unit]
+Description=Diagnose All of Create 2.9 release and startup errors
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/all-of-create-2.9-diagnostics
+SuccessExitStatus=2
+TimeoutStartSec=5min

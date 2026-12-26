@@ -19,6 +19,7 @@ SkyFactory are isolated world products on the shared operating layer.
 - `systemd/minecraft-alert@.service` + `systemd/onfailure-alert.conf` — failure alerting: any unit declaring `OnFailure=minecraft-alert@%p.service` (natively or via the drop-in) pushes an ntfy notification when it enters failed state. See runbook OPS-004.
 - `minecraft-logrotate.conf` — log rotation policy for the audit log and Nginx logs (30-day retention). Sole owner of the Nginx logs: the stock `/etc/logrotate.d/nginx` is deleted on the VPS (a duplicate claim makes the nightly logrotate run exit 1), and the deploy workflow fails validation if it reappears.
 - `bluemap-world.conf` — BlueMap world-rendering config, including POI marker definitions (server spawn pin)
+- `diagnose-all-of-create-v2.9.py` — read-only, progress-reporting live release and startup-error diagnostic; installed as `/usr/local/sbin/all-of-create-2.9-diagnostics`
 
 ## Release layout and future pack evaluation
 

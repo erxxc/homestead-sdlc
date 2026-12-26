@@ -72,3 +72,23 @@ world and runtime are not modified by the 2.9 launch:
 ```bash
 sudo /usr/local/sbin/minecraft-slot-switch mc all-of-create/2.6
 ```
+
+## Diagnose the 2.9 startup errors
+
+The server remains online, but its initial 2.9 startup logged 288 loot-table
+parse errors and 55 recipe parse errors. The read-only diagnostic script checks
+the live release, world, services, API, all 181 mod hashes, and the startup log.
+It identifies affected namespaces and the jars containing their data. It
+prints each check as it runs and saves a JSON report even if a check fails.
+
+Run it from the VPS admin account:
+
+```bash
+sudo /usr/local/sbin/all-of-create-2.9-diagnostics
+```
+
+The report path is printed at the end under
+`/var/log/aoc-v2.9-diagnostics/`. Exit code 0 means no findings, 2 means the
+diagnostic completed with startup errors to review, and 1 means a check or
+report write failed. An error message names the failed step immediately.
+The script does not change mods, recipes, worlds, or services.
